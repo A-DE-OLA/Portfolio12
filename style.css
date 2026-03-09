@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #eee;
+  margin: 0;
+  padding: 0;
+  background-image: url(./);
+}
+
+header {
+  text-align: center;
+  padding: 50px;
+  background: #222;
+}
+
+header span {
+  color: orange;
+}
+
+section {
+  padding: 40px;
+  border-bottom: 1px solid #333;
+}
+
+.profile-img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+.btn {
+  background: orange;
+  color: #111;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.skills .skill {
+  margin: 10px 0;
+}
+
+.bar {
+  background: #333;
+  height: 10px;
+  width: 100%;
+}
+
+.bar div {
+  background: orange;
+  height: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.grid img {
+  width: 100%;
+  border: 2px solid #333;
+}
+
+.services .service {
+  background: #222;
+  padding: 15px;
+  margin: 10px 0;
+  border-left: 5px solid orange;
+}
+.contact {
+  text-align: center;
+}
+footer{
+  text-align: center;
+  padding: 15px;
+  background: orange;
+  color: white;
+  margin-top: 20px;
+}
